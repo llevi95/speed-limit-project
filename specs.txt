@@ -1,0 +1,27 @@
+REQ1: When it is dark or there is danger of black ice the
+speed limit on the highway shall be reduced in such a way
+that there will be on average at most one near-accident per hour.
+
+REQ2: When poor air quality is predicted the speed limit on the
+highway shall be reduced in an appropriate way.
+
+REQ3: If there is no reason to reduce the speed limit because of
+
+REQ1 or REQ2, it is set to 80 km/h.
+
+
+SPEC1: It is dark when the illuminance is below 500 millilux.
+
+SPEC2: There is danger of black ice if there is more than 1000
+
+micrometers water on the road and the temperature is below zero
+degrees Celsius.
+SPEC3: A neural network shall learn from sensor data how
+
+• weather,
+• current speed limit and the
+• number of near-accidents
+are connected.
+
+SPEC4: A near-accident is defined as a car skidding or getting too
+close to another car or the highway guardrail.
