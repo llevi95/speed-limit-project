@@ -390,10 +390,6 @@ Possible enhancements:
 
 Educational project for Software Engineering course.
 
-## Contributors
-
-University student project - Software Engineering & AI module
-
 ---
 
 **Note**: This is a prototype system for educational purposes. Production deployment would require additional safety validations, redundancy systems, and regulatory approvals.

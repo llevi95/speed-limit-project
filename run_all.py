@@ -15,7 +15,7 @@ def run_step(cmd, description):
         sys.exit(1)
     print(f"✓ {description} completed successfully")
 
-print("Speed Limit Project - Simple Version")
+print("Speed Limit Project")
 print("=" * 40)
 
 # Check if we're in a virtual environment

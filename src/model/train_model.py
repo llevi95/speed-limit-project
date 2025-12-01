@@ -18,7 +18,7 @@ with open(input_path, 'rb') as f:
     df = pickle.load(f)
 
 # Prepare features and target
-feature_cols = ['temp', 'light', 'water', 'humidity', 'is_dark', 'black_ice_risk', 'hour']
+feature_cols = ['temp', 'light', 'water', 'humidity', 'is_dark', 'black_ice_risk', 'hour', 'accidents']
 X = df[feature_cols].values
 y = df['speed_limit'].values
 
